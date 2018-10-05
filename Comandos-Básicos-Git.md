@@ -1,12 +1,12 @@
 
-##  Configuar Git (Cuando se utiliza por primera vez)
+##  Configuar Git (Cuando se utiliza por primera vez)-----
 
 $ git config --global user.name "Renato Balcazar"
 
 $ git config --global user.email email@example.com
 
 
-## Comandos más usados
+## Comandos más usados -----------------------
 Clonar repositorio:  git clone
 
 Estado del repositorio: git status
