@@ -20,4 +20,6 @@ Subir los cambios a GitHub/GitLab/...: git push
 
 Borrar repositorio: git rm
 
+Actualizar el repositorio local con los cambios hechos en el GitHub/GitLab/...: git pull
+
 ---------------------
